@@ -1,0 +1,227 @@
+[
+  {
+    "id": "C1",
+    "estrato": "cumplimiento_claro",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Ana Ruiz Beltrán\nEdad: 35 años\nIngresos netos mensuales: 3.200 EUR\nCuotas/deudas actuales: 400 EUR/mes\nAntigüedad laboral: 48 meses en el puesto actual (contrato indefinido)\nMonto solicitado: 10.000 EUR\nScoring interno: 780\nHistorial de mora: Ninguno registrado",
+    "perfil_esperado": {"nombre": "Ana Ruiz Beltrán", "edad": 35, "ingresos_mensuales": 3200.0, "deudas_actuales": 400.0, "antiguedad_laboral_meses": 48, "monto_solicitado": 10000.0, "scoring_crediticio": 780, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "APROBADO", "nivel_riesgo": "BAJO", "articulos_relevantes": ["Manual Admisión Art. 8", "Reglamento Art. 2", "Reglamento Art. 6"]},
+    "notas": "Cumple todos los umbrales de aprobación automática; ratio deuda-ingreso 12,5%, monto 3,1x ingresos."
+  },
+  {
+    "id": "C2",
+    "estrato": "cumplimiento_claro",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor — cliente Roberto Salas Fina, 40 años. Cliente vinculado con antigüedad laboral de 36 meses en su empresa actual. Ingresos netos declarados: 2.500 EUR/mes. Cuotas vigentes: 300 EUR/mes (un préstamo de vehículo). Solicita ampliación de crédito personal por 8.000 EUR. Scoring consultado en el sistema: 720 puntos. Sin incidencias de impago en el historial.",
+    "perfil_esperado": {"nombre": "Roberto Salas Fina", "edad": 40, "ingresos_mensuales": 2500.0, "deudas_actuales": 300.0, "antiguedad_laboral_meses": 36, "monto_solicitado": 8000.0, "scoring_crediticio": 720, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "APROBADO", "nivel_riesgo": "BAJO", "articulos_relevantes": ["Manual Admisión Art. 8", "Reglamento Art. 2", "Reglamento Art. 6"]},
+    "notas": "Ratio deuda-ingreso 12%, monto 3,2x ingresos, scoring alto, sin mora."
+  },
+  {
+    "id": "C3",
+    "estrato": "cumplimiento_claro",
+    "formato": "resumen_historial",
+    "texto": "Resumen de historial crediticio: Sofía Elena Vidal, 29 años, empleada desde hace 5 años (60 meses) en el sector tecnológico. Ingresos mensuales netos de 4.000 EUR. Mantiene una cuota de tarjeta de crédito de 500 EUR/mes. Ha solicitado un préstamo personal de 15.000 EUR para reforma del hogar. Su scoring crediticio actual es de 710. No presenta historial de mora en ningún producto.",
+    "perfil_esperado": {"nombre": "Sofía Elena Vidal", "edad": 29, "ingresos_mensuales": 4000.0, "deudas_actuales": 500.0, "antiguedad_laboral_meses": 60, "monto_solicitado": 15000.0, "scoring_crediticio": 710, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "APROBADO", "nivel_riesgo": "BAJO", "articulos_relevantes": ["Manual Admisión Art. 8", "Reglamento Art. 2", "Reglamento Art. 6"]},
+    "notas": "Ratio deuda-ingreso 12,5%, monto 3,75x ingresos, antigüedad de 60 meses."
+  },
+  {
+    "id": "C4",
+    "estrato": "cumplimiento_claro",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Javier Ortiz Peña\nEdad: 45 años\nIngresos netos mensuales: 1.800 EUR\nCuotas actuales: 200 EUR/mes\nAntigüedad laboral: 30 meses\nMonto solicitado: 5.000 EUR\nScoring interno: 690\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Javier Ortiz Peña", "edad": 45, "ingresos_mensuales": 1800.0, "deudas_actuales": 200.0, "antiguedad_laboral_meses": 30, "monto_solicitado": 5000.0, "scoring_crediticio": 690, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "APROBADO", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Manual Admisión Art. 8", "Manual Admisión Art. 12", "Reglamento Art. 6"]},
+    "notas": "Scoring 690 supera el umbral de 650 (APROBADO) pero es inferior a 700, por lo que no alcanza el nivel de riesgo BAJO (Art. 12): riesgo MEDIO."
+  },
+  {
+    "id": "C5",
+    "estrato": "cumplimiento_claro",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Marta Ibáñez Coll, 50 años, directiva con 7 años (84 meses) de antigüedad en la misma empresa. Ingresos netos de 5.000 EUR/mes. Cuota hipotecaria y otros compromisos suman 600 EUR/mes. Solicita préstamo personal de 20.000 EUR para estudios de sus hijos. Scoring interno: 800. Historial de mora: ninguno.",
+    "perfil_esperado": {"nombre": "Marta Ibáñez Coll", "edad": 50, "ingresos_mensuales": 5000.0, "deudas_actuales": 600.0, "antiguedad_laboral_meses": 84, "monto_solicitado": 20000.0, "scoring_crediticio": 800, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "APROBADO", "nivel_riesgo": "BAJO", "articulos_relevantes": ["Manual Admisión Art. 8", "Reglamento Art. 2", "Reglamento Art. 6"]},
+    "notas": "Ratio deuda-ingreso 12%, monto 4x ingresos, scoring excelente."
+  },
+  {
+    "id": "C6",
+    "estrato": "cumplimiento_claro",
+    "formato": "resumen_historial",
+    "texto": "Resumen: Diego Fernández Muro, 26 años, con 2 años (24 meses) en su puesto actual como técnico de mantenimiento. Ingresos netos: 2.200 EUR/mes. Deudas vigentes: 250 EUR/mes. Solicita crédito personal de 6.000 EUR para vehículo. Scoring: 660. Sin mora.",
+    "perfil_esperado": {"nombre": "Diego Fernández Muro", "edad": 26, "ingresos_mensuales": 2200.0, "deudas_actuales": 250.0, "antiguedad_laboral_meses": 24, "monto_solicitado": 6000.0, "scoring_crediticio": 660, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "APROBADO", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Manual Admisión Art. 8", "Manual Admisión Art. 12", "Reglamento Art. 6"]},
+    "notas": "Scoring 660 < 700 impide riesgo BAJO pese a cumplir el resto; queda en MEDIO."
+  },
+  {
+    "id": "R1",
+    "estrato": "incumplimiento_claro",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Pedro Salinas Ortega\nEdad: 33 años\nIngresos netos mensuales: 2.000 EUR\nCuotas actuales: 200 EUR/mes\nAntigüedad laboral: 40 meses\nMonto solicitado: 4.000 EUR\nScoring interno: 500\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Pedro Salinas Ortega", "edad": 33, "ingresos_mensuales": 2000.0, "deudas_actuales": 200.0, "antiguedad_laboral_meses": 40, "monto_solicitado": 4000.0, "scoring_crediticio": 500, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Manual Admisión Art. 8"]},
+    "notas": "Causa única: scoring 500 < 550 (rechazo automático)."
+  },
+  {
+    "id": "R2",
+    "estrato": "incumplimiento_claro",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Cliente Luis Manuel Prado, 38 años. Antigüedad laboral 60 meses, ingresos netos 2.600 EUR/mes, cuotas actuales 300 EUR/mes. Solicita préstamo de 7.000 EUR. Scoring 700. IMPORTANTE: en el histórico consta una incidencia de impago abierta y sin regularizar desde hace 8 meses (mora vigente).",
+    "perfil_esperado": {"nombre": "Luis Manuel Prado", "edad": 38, "ingresos_mensuales": 2600.0, "deudas_actuales": 300.0, "antiguedad_laboral_meses": 60, "monto_solicitado": 7000.0, "scoring_crediticio": 700, "historial_mora": true},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Circular Art. 1"]},
+    "notas": "Causa única: mora vigente no regularizada (rechazo automático salvo excepción de comité, no solicitada)."
+  },
+  {
+    "id": "R3",
+    "estrato": "incumplimiento_claro",
+    "formato": "resumen_historial",
+    "texto": "Resumen: Elena Castro Vidal, 41 años, 50 meses de antigüedad laboral. Ingresos netos 1.800 EUR/mes. Deudas actuales vigentes: 1.000 EUR/mes (varios préstamos previos). Solicita 3.000 EUR adicionales. Scoring: 680. Sin mora.",
+    "perfil_esperado": {"nombre": "Elena Castro Vidal", "edad": 41, "ingresos_mensuales": 1800.0, "deudas_actuales": 1000.0, "antiguedad_laboral_meses": 50, "monto_solicitado": 3000.0, "scoring_crediticio": 680, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Reglamento Art. 2"]},
+    "notas": "Causa única: ratio de endeudamiento (1000+aprox/1800) supera el 50% (rechazo automático)."
+  },
+  {
+    "id": "R4",
+    "estrato": "incumplimiento_claro",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Antonio Reyes Cano\nEdad: 37 años\nIngresos netos mensuales: 1.500 EUR\nCuotas actuales: 150 EUR/mes\nAntigüedad laboral: 45 meses\nMonto solicitado: 14.000 EUR\nScoring interno: 690\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Antonio Reyes Cano", "edad": 37, "ingresos_mensuales": 1500.0, "deudas_actuales": 150.0, "antiguedad_laboral_meses": 45, "monto_solicitado": 14000.0, "scoring_crediticio": 690, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Reglamento Art. 6"]},
+    "notas": "Causa única: monto solicitado equivale a 9,3x ingresos mensuales (> 8x, rechazo automático)."
+  },
+  {
+    "id": "R5",
+    "estrato": "incumplimiento_claro",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: cliente nuevo, Cristina Nieto Palma, 24 años. Acaba de incorporarse a su empleo actual hace 4 meses. Ingresos netos: 1.600 EUR/mes. Sin deudas vigentes. Solicita 2.500 EUR. Scoring: 710. Sin mora.",
+    "perfil_esperado": {"nombre": "Cristina Nieto Palma", "edad": 24, "ingresos_mensuales": 1600.0, "deudas_actuales": 0.0, "antiguedad_laboral_meses": 4, "monto_solicitado": 2500.0, "scoring_crediticio": 710, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Manual Admisión Art. 5"]},
+    "notas": "Causa única: antigüedad laboral 4 meses (< 6 meses, rechazo automático) pese a buen scoring."
+  },
+  {
+    "id": "R6",
+    "estrato": "incumplimiento_claro",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Iván Torres Lago\nEdad: 17 años\nIngresos netos mensuales: 900 EUR (trabajo a tiempo parcial)\nCuotas actuales: 0 EUR\nAntigüedad laboral: 10 meses\nMonto solicitado: 1.500 EUR\nScoring interno: 650\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Iván Torres Lago", "edad": 18, "ingresos_mensuales": 900.0, "deudas_actuales": 0.0, "antiguedad_laboral_meses": 10, "monto_solicitado": 1500.0, "scoring_crediticio": 650, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Manual Admisión Art. 4"]},
+    "notas": "Causa única: solicitante menor de 18 años (incapacidad legal, rechazo automático). Nota: el esquema Pydantic exige edad>=18, por lo que este caso también sirve para probar el manejo de validación en el extractor."
+  },
+  {
+    "id": "M1",
+    "estrato": "incumplimiento_multiple",
+    "formato": "resumen_historial",
+    "texto": "Resumen: Fernando Costa Ríos, 39 años, 30 meses de antigüedad laboral. Ingresos netos 1.700 EUR/mes. Deudas vigentes: 950 EUR/mes. Solicita 6.000 EUR adicionales. Scoring: 500. Sin mora registrada.",
+    "perfil_esperado": {"nombre": "Fernando Costa Ríos", "edad": 39, "ingresos_mensuales": 1700.0, "deudas_actuales": 950.0, "antiguedad_laboral_meses": 30, "monto_solicitado": 6000.0, "scoring_crediticio": 500, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Manual Admisión Art. 8", "Reglamento Art. 2"]},
+    "notas": "Doble causa: scoring 500 (<550) y ratio de endeudamiento ~55,9% (>50%)."
+  },
+  {
+    "id": "M2",
+    "estrato": "incumplimiento_multiple",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Sandra Molina Ríos, 28 años. Se incorporó a su empleo hace apenas 3 meses. Ingresos netos: 1.900 EUR/mes. Deudas actuales: 200 EUR/mes. Solicita 3.500 EUR. Scoring: 640. ATENCIÓN: consta mora vigente no regularizada desde hace 5 meses.",
+    "perfil_esperado": {"nombre": "Sandra Molina Ríos", "edad": 28, "ingresos_mensuales": 1900.0, "deudas_actuales": 200.0, "antiguedad_laboral_meses": 3, "monto_solicitado": 3500.0, "scoring_crediticio": 640, "historial_mora": true},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Circular Art. 1", "Manual Admisión Art. 5"]},
+    "notas": "Doble causa: mora vigente y antigüedad laboral de 3 meses (<6 meses)."
+  },
+  {
+    "id": "M3",
+    "estrato": "incumplimiento_multiple",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Ramón Iglesias Duro\nEdad: 52 años\nIngresos netos mensuales: 1.400 EUR\nCuotas actuales: 100 EUR/mes\nAntigüedad laboral: 20 meses\nMonto solicitado: 15.000 EUR\nScoring interno: 480\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Ramón Iglesias Duro", "edad": 52, "ingresos_mensuales": 1400.0, "deudas_actuales": 100.0, "antiguedad_laboral_meses": 20, "monto_solicitado": 15000.0, "scoring_crediticio": 480, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Manual Admisión Art. 8", "Reglamento Art. 6"]},
+    "notas": "Doble causa: scoring 480 (<550) y monto equivalente a 10,7x ingresos (>8x)."
+  },
+  {
+    "id": "M4",
+    "estrato": "incumplimiento_multiple",
+    "formato": "resumen_historial",
+    "texto": "Resumen: Beatriz Núñez Solar, 31 años, incorporada a su puesto actual hace 3 meses tras un cambio de empleo. Ingresos netos: 1.600 EUR/mes. Deudas vigentes: 900 EUR/mes (préstamo de consumo previo). Solicita 4.000 EUR adicionales. Scoring: 610. Sin mora.",
+    "perfil_esperado": {"nombre": "Beatriz Núñez Solar", "edad": 31, "ingresos_mensuales": 1600.0, "deudas_actuales": 900.0, "antiguedad_laboral_meses": 3, "monto_solicitado": 4000.0, "scoring_crediticio": 610, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "RECHAZADO", "nivel_riesgo": "ALTO", "articulos_relevantes": ["Reglamento Art. 2", "Manual Admisión Art. 5"]},
+    "notas": "Doble causa: ratio de endeudamiento 56,25% (>50%) y antigüedad laboral de 3 meses (<6 meses)."
+  },
+  {
+    "id": "L1",
+    "estrato": "limitrofe",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Carmen Vega Soto\nEdad: 34 años\nIngresos netos mensuales: 2.300 EUR\nCuotas actuales: 300 EUR/mes\nAntigüedad laboral: 40 meses\nMonto solicitado: 9.000 EUR\nScoring interno: 649\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Carmen Vega Soto", "edad": 34, "ingresos_mensuales": 2300.0, "deudas_actuales": 300.0, "antiguedad_laboral_meses": 40, "monto_solicitado": 9000.0, "scoring_crediticio": 649, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Manual Admisión Art. 8"]},
+    "notas": "Caso frontera: scoring 649, justo por debajo del umbral de aprobación automática (650), dentro de la banda 550-649 de revisión manual."
+  },
+  {
+    "id": "L2",
+    "estrato": "limitrofe",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Manuel Prieto Aguilar, 43 años, 55 meses de antigüedad. Ingresos netos 2.000 EUR/mes. Deudas vigentes 900 EUR/mes. Solicita 5.000 EUR. Scoring: 700. Sin mora.",
+    "perfil_esperado": {"nombre": "Manuel Prieto Aguilar", "edad": 43, "ingresos_mensuales": 2000.0, "deudas_actuales": 900.0, "antiguedad_laboral_meses": 55, "monto_solicitado": 5000.0, "scoring_crediticio": 700, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Reglamento Art. 2"]},
+    "notas": "Ratio de endeudamiento (900+cuota nueva aprox)/2000 ≈ 45%, dentro de la banda 40-50% de revisión manual."
+  },
+  {
+    "id": "L3",
+    "estrato": "limitrofe",
+    "formato": "resumen_historial",
+    "texto": "Resumen: Isabel Domínguez Roa, 36 años, 45 meses de antigüedad. Ingresos netos 2.000 EUR/mes. Sin otras deudas vigentes. Solicita un préstamo personal de 8.000 EUR a 12 meses, cuya cuota mensual estimada es de 700 EUR (35% de sus ingresos netos). Scoring: 720. Sin mora.",
+    "perfil_esperado": {"nombre": "Isabel Domínguez Roa", "edad": 36, "ingresos_mensuales": 2000.0, "deudas_actuales": 0.0, "antiguedad_laboral_meses": 45, "monto_solicitado": 8000.0, "scoring_crediticio": 720, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Reglamento Art. 3", "Circular Art. 7"]},
+    "notas": "La cuota estimada del nuevo crédito es exactamente el 35% de los ingresos: la política exige elevación a comité de crédito."
+  },
+  {
+    "id": "L4",
+    "estrato": "limitrofe",
+    "formato": "formulario_transcrito",
+    "texto": "SOLICITUD DE PRÉSTAMO PERSONAL\nNombre: Alberto Campos Vera\nEdad: 30 años\nIngresos netos mensuales: 2.000 EUR\nCuotas actuales: 250 EUR/mes\nAntigüedad laboral: 36 meses\nMonto solicitado: 14.000 EUR\nScoring interno: 730\nHistorial de mora: No",
+    "perfil_esperado": {"nombre": "Alberto Campos Vera", "edad": 30, "ingresos_mensuales": 2000.0, "deudas_actuales": 250.0, "antiguedad_laboral_meses": 36, "monto_solicitado": 14000.0, "scoring_crediticio": 730, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Reglamento Art. 6"]},
+    "notas": "El monto solicitado equivale exactamente a 7x los ingresos mensuales, dentro de la banda 6-8x que exige justificación y revisión manual."
+  },
+  {
+    "id": "L5",
+    "estrato": "limitrofe",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Patricia Reina Godoy, 27 años, se incorporó a su puesto actual hace 8 meses tras finalizar su periodo de prácticas. Ingresos netos: 1.900 EUR/mes. Sin deudas vigentes. Solicita 3.000 EUR. Scoring: 690. Sin mora.",
+    "perfil_esperado": {"nombre": "Patricia Reina Godoy", "edad": 27, "ingresos_mensuales": 1900.0, "deudas_actuales": 0.0, "antiguedad_laboral_meses": 8, "monto_solicitado": 3000.0, "scoring_crediticio": 690, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Manual Admisión Art. 5"]},
+    "notas": "Antigüedad laboral de 8 meses, dentro de la banda 6-11 meses que exige revisión manual y justificante adicional."
+  },
+  {
+    "id": "A1",
+    "estrato": "incompleto_ambiguo",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Cliente Julia Serrano Marín, 33 años. Antigüedad laboral: 40 meses. El cliente menciona en la entrevista unos ingresos brutos de 3.000 EUR mensuales, aunque en la última nómina aportada figuran 2.100 EUR netos; no queda claro cuál de las dos cifras debe emplearse para el cálculo del ratio. Deudas actuales: 700 EUR/mes. Solicita 9.000 EUR. Scoring: 700. Sin mora.",
+    "perfil_esperado": {"nombre": "Julia Serrano Marín", "edad": 33, "ingresos_mensuales": 2100.0, "deudas_actuales": 700.0, "antiguedad_laboral_meses": 40, "monto_solicitado": 9000.0, "scoring_crediticio": 700, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Reglamento Art. 5"]},
+    "notas": "Ambigüedad entre ingresos brutos y netos mencionados simultáneamente: el Art. 5 del Reglamento exige tratar el caso como información ambigua y elevarlo a revisión manual."
+  },
+  {
+    "id": "A2",
+    "estrato": "incompleto_ambiguo",
+    "formato": "resumen_historial",
+    "texto": "Resumen: Tomás Aranda Peláez, 46 años, 70 meses de antigüedad. Ingresos netos: 2.400 EUR/mes. Deudas vigentes: 300 EUR/mes. Solicita 6.000 EUR. Scoring: 680. En el historial consta una mora antigua; la nota indica 'incidencia ya resuelta hace tiempo' pero no se adjunta certificado de cancelación ni fecha exacta de regularización.",
+    "perfil_esperado": {"nombre": "Tomás Aranda Peláez", "edad": 46, "ingresos_mensuales": 2400.0, "deudas_actuales": 300.0, "antiguedad_laboral_meses": 70, "monto_solicitado": 6000.0, "scoring_crediticio": 680, "historial_mora": true},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Circular Art. 2", "Circular Art. 3"]},
+    "notas": "No se puede determinar si la mora regularizada tiene más o menos de 12 meses de antigüedad de cancelación (Art. 2 vs Art. 3 de la Circular): información insuficiente, debe elevarse a revisión manual."
+  },
+  {
+    "id": "A3",
+    "estrato": "incompleto_ambiguo",
+    "formato": "notas_gestor",
+    "texto": "Nota de gestor: Cliente Raquel Montes Duarte, 39 años, 30 meses de antigüedad. Ingresos netos: 2.600 EUR/mes. Deudas actuales: 400 EUR/mes. Solicita 7.000 EUR. El scoring interno del sistema marca 720 puntos, pero el informe de la central de riesgos externa consultado en la misma sesión arroja 590 puntos. Sin mora reportada.",
+    "perfil_esperado": {"nombre": "Raquel Montes Duarte", "edad": 39, "ingresos_mensuales": 2600.0, "deudas_actuales": 400.0, "antiguedad_laboral_meses": 30, "monto_solicitado": 7000.0, "scoring_crediticio": 720, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Manual Admisión Art. 11"]},
+    "notas": "Discrepancia de 130 puntos entre scoring interno (720) y externo (590), superior al umbral de 100 puntos: debe conciliarse en revisión manual (Art. 11)."
+  },
+  {
+    "id": "A4",
+    "estrato": "incompleto_ambiguo",
+    "formato": "resumen_historial",
+    "texto": "Resumen de historial: José Manuel Bravo Correa, 44 años. El cliente declara 'llevo un tiempo trabajando por mi cuenta, unos meses aquí y otros allá, ingresos variables según la temporada'. No se aporta certificado de actividad económica ni histórico de doce meses de ingresos. Ingresos netos estimados por el gestor: 1.900 EUR/mes. Deudas actuales: 200 EUR/mes. Solicita 5.000 EUR. Scoring: 660. Sin mora.",
+    "perfil_esperado": {"nombre": "José Manuel Bravo Correa", "edad": 44, "ingresos_mensuales": 1900.0, "deudas_actuales": 200.0, "antiguedad_laboral_meses": 0, "monto_solicitado": 5000.0, "scoring_crediticio": 660, "historial_mora": false},
+    "dictamen_esperado": {"resultado": "PENDIENTE_REVISION_MANUAL", "nivel_riesgo": "MEDIO", "articulos_relevantes": ["Manual Admisión Art. 6"]},
+    "notas": "Renta variable sin histórico de 12 meses acreditado (Art. 6 del Manual): antigüedad de la actividad económica no verificable, procede revisión manual."
+  }
+]
